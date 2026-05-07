@@ -1,0 +1,56 @@
+{
+    "list":[
+      {
+        "alarmStatus": 1,
+        "endNumber": "YK1056+410",
+        "flag": "SP_VARIABLE_BOARD_DOWNLOAD",
+        "id": 610,
+        "spaceTypeName": "通道",
+        "spaceUnitCode": "001",
+        "spaceUnitId": 26,
+        "startNumber": "YK1056+410",
+        "subComponentCode": "BXB",
+        "subComponentId": 61,
+        "subComponentName": "可变情报板"
+      },
+      {
+        "alarmStatus": 1,
+        "endNumber": "ZK1057+930",
+        "flag": "0",
+        "id": 611,
+        "spaceTypeName": "通道",
+        "spaceUnitCode": "001",
+        "spaceUnitId": 26,
+        "startNumber": "ZK1057+930",
+        "subComponentCode": "BXB",
+        "subComponentId": 61,
+        "subComponentName": "可变情报板"
+      },
+      {
+        "alarmStatus": 1,
+        "endNumber": "ZK1059+000",
+        "flag": "0",
+        "id": 633,
+        "spaceTypeName": "通道",
+        "spaceUnitCode": "003",
+        "spaceUnitId": 28,
+        "startNumber": "ZK1059+000",
+        "subComponentCode": "BXB",
+        "subComponentId": 61,
+        "subComponentName": "可变情报板"
+      },
+      {
+        "alarmStatus": 1,
+        "endNumber": "YK1055+300",
+        "flag": "0",
+        "id": 634,
+        "spaceTypeName": "通道",
+        "spaceUnitCode": "003",
+        "spaceUnitId": 28,
+        "startNumber": "YK1055+300",
+        "subComponentCode": "BXB",
+        "subComponentId": 61,
+        "subComponentName": "可变情报板"
+      }
+    ]
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20.988" height="23.854" viewBox="0 0 20.988 23.854">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.222" y1="0.03" x2="0.345" y2="0.348" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#5ad754"/>
+      <stop offset="0.256" stop-color="#3ab989"/>
+      <stop offset="1" stop-color="#0083e8"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.222" y1="0.03" x2="0.827" y2="0.946" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#3ab0ff"/>
+      <stop offset="1" stop-color="#00478e"/>
+    </linearGradient>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.5" gradientTransform="translate(0 -0.078) scale(1 1.156)" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#2a94d5"/>
+      <stop offset="1" stop-color="#66d0f9"/>
+    </radialGradient>
+    <linearGradient id="linear-gradient-3" x1="0.055" y1="0.082" x2="0.597" y2="0.952" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#bcf6ff"/>
+      <stop offset="0.319" stop-color="#c2fbff"/>
+      <stop offset="1" stop-color="#0284e5"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0385e5"/>
+      <stop offset="1" stop-color="#0183e6"/>
+    </linearGradient>
+    <filter id="路径_32" x="4.123" y="5.747" width="16.865" height="18.106" filterUnits="userSpaceOnUse">
+      <feOffset dy="2" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feFlood flood-color="#023b66"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="组_6849" data-name="组 6849" transform="translate(-267.001 -286.204)">
+    <path id="减去_106" data-name="减去 106" d="M8.43,12.9h0l-2.981-.005L2.034,12.9A2.054,2.054,0,0,1,0,10.829V2.07A2.055,2.055,0,0,1,2.034,0H5.367a.028.028,0,0,0,.02.006A.459.459,0,0,1,5.8.262l1.308,1.8h3.56A2.051,2.051,0,0,1,12.7,4.122V4.2a2.064,2.064,0,0,1,1.515,2,2.253,2.253,0,0,1-.073.546l-.424,1.81A3.69,3.69,0,0,0,12.1,8.185a3.809,3.809,0,0,0-3.772,3.836,4.05,4.05,0,0,0,.1.876Z" transform="translate(267.773 286.958)" fill="url(#linear-gradient)"/>
+    <path id="减去_105" data-name="减去 105" d="M4.985,9.18H4.977L.441,9.168a.312.312,0,0,1-.28-.153c-.527-.758.4-4.266.507-4.664A.073.073,0,0,1,.675,4.32L2.087,0H12.219a2.148,2.148,0,0,1,1.515,2.108,2.567,2.567,0,0,1-.069.582L13.238,4.6a3.542,3.542,0,0,0-1.613-.393A3.918,3.918,0,0,0,7.857,8.254a4.39,4.39,0,0,0,.1.92L4.977,9.168l.007.006V9.18Z" transform="translate(268.257 290.678)" fill="url(#linear-gradient-2)"/>
+    <path id="路径_5532" data-name="路径 5532" d="M5.665,0A5.847,5.847,0,0,1,8.141.489a4.253,4.253,0,0,1,.888.526,2.181,2.181,0,0,1,.525.657c0-.066-.525,1.946-.525,1.946a3.922,3.922,0,0,0-4.25.4C3.358,5.037,3.21,6.7,3.243,8.157a23.4,23.4,0,0,1-2.667,0A8.2,8.2,0,0,1,0,5.666,5.665,5.665,0,0,1,5.665,0Z" transform="translate(272.443 291.645)" opacity="0.33" fill="url(#radial-gradient)"/>
+    <path id="减去_104" data-name="减去 104" d="M7.75,14.186a.653.653,0,1,1,.645-.654A.65.65,0,0,1,7.75,14.186Zm-1.75,0H2.24A2.26,2.26,0,0,1,0,11.91V2.275A2.261,2.261,0,0,1,2.24,0H5.911l.015,0a.508.508,0,0,1,.465.285L7.835,2.257h3.923A2.26,2.26,0,0,1,14,4.532v.079a2.273,2.273,0,0,1,1.666,2.2,2.359,2.359,0,0,1-.079.6l-.517,2.211a3.751,3.751,0,0,0-1.047-.516l.493-1.933a1.215,1.215,0,0,0,.052-.346,1.13,1.13,0,0,0-1.12-1.138.58.58,0,0,0-.067,0H4.067a1.127,1.127,0,0,0-1.09.874l-1.283,5.02a1.171,1.171,0,0,0-.035.285,1.13,1.13,0,0,0,1.12,1.137H6a.585.585,0,0,1,0,1.17v.006ZM2.247,1.132a1.13,1.13,0,0,0-1.12,1.137V9.2l.665-2.848L1.8,6.348A2.257,2.257,0,0,1,4,4.523h8.876a1.132,1.132,0,0,0-1.12-1.132H7.579a.555.555,0,0,1-.064,0,.564.564,0,0,1-.488-.284L5.581,1.132Z" transform="translate(267.001 286.204)" fill="url(#linear-gradient-3)"/>
+    <g id="组_6847" data-name="组 6847" transform="translate(276.451 295.655)">
+      <g transform="matrix(1, 0, 0, 1, -9.45, -9.45)" filter="url(#路径_32)">
+        <path id="路径_32-2" data-name="路径 32" d="M272.7,254.234l.4-.094-.5-.309Zm-.5-2.415c.612.011,1-.16.985-.351s-.389-.332-.985-.34-.865.217-.878.354C271.3,251.66,271.594,251.808,272.2,251.819Z" transform="translate(-259.7 -239.88)" fill="url(#linear-gradient-4)"/>
+      </g>
+      <path id="路径_33" data-name="路径 33" d="M535.855,539a3.275,3.275,0,1,0,3.275,3.275A3.275,3.275,0,0,0,535.855,539Zm-1.242,4.129c0,.075.084.271.922.3v.321c-.608-.028-1.207-.125-1.258-.489v-2.172c.2-.755,2.573-.752,2.718,0a.478.478,0,0,1-.213.426s-.242.265-1.154.265-1.015-.253-1.015-.253v.5c0,.08.1.442,1.049.437.06,0,.192,0,.3,0v.377c-.108,0-.24,0-.3,0-.913,0-1.049-.29-1.049-.29Zm3.306-1.093-1.209,1.942-.727.169-.169-.728,1.209-1.942a.091.091,0,0,1,.124-.028l.744.464a.09.09,0,0,1,.04.056A.089.089,0,0,1,537.919,542.036Z" transform="translate(-532.58 -539)" fill="url(#linear-gradient-4)"/>
+    </g>
+  </g>
+</svg>

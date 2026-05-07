@@ -1,0 +1,46 @@
+.chartBox{
+    width: 608px;
+    height: 266px;
+    background: #ffffff;
+    box-shadow: 0px 3px 6px 0px rgba(0,0,0,0.16);
+    padding: 20px 20px 0px 20px;
+    margin-right: 10px;
+    box-sizing: border-box;
+}
+.chartTitle{
+    color: #4f7aff;
+    font-size: 16px;
+}
+.tab-button {
+    cursor: pointer;
+    display: inline-block;
+    // width: 48px;
+    height: 16px;
+    font-size: 12px;
+    text-align: center;
+    line-height: 16px; /* 垂直居中 */
+    margin-right: 10px;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    color: #262626;
+    font-weight: 400;
+  }
+  
+  .tab-button.active {
+    color: #4b99ff; /* 选中时的文字颜色 */
+
+    border-bottom: 1px solid #4b99ff; /* 选中时的边框 */
+  }
+  
+  .tab-button:hover {
+    background-color: rgba(75, 153, 255, 0.1); /* 可选：悬停时的背景色 */
+  }
+  .disfr{
+    display: flex;
+  }
+  .jsb{
+    justify-content: space-between;
+  }
+  .ac{
+    align-items: center;
+  }

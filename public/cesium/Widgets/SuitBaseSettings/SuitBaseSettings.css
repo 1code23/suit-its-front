@@ -1,0 +1,71 @@
+/* packages/widgets/Source/SuitBaseSettings/SuitBaseSettings.css */
+.suit-base-settings-wrapper {
+  position: relative;
+  display: inline-block;
+}
+.suit-base-settings {
+  padding: 12px 6px;
+  visibility: hidden;
+  position: absolute;
+  top: 38px;
+  background-color: rgba(38, 38, 38, 0.75);
+  border: 1px solid #444;
+  right: 2px;
+  width: 300px;
+  border-radius: 6px;
+  transform: scale(0.01);
+  transform-origin: 234px -10px;
+  transition: visibility 0s 0.25s, transform 0.25s ease-in;
+}
+.suit-base-settings-img {
+  width: 75%;
+  height: 75%;
+}
+.suit-base-settings-visible {
+  visibility: visible;
+  transform: scale(1);
+  transition: transform 0.25s ease-out;
+}
+.suit-base-settings-title {
+  display: block;
+  font-family: sans-serif;
+  font-size: 11pt;
+  text-align: left;
+  color: #edffff;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #aaa;
+}
+.suit-base-settings table {
+  display: table;
+  border-collapse: separate;
+  box-sizing: border-box;
+  text-indent: initial;
+  border-spacing: 2px;
+  border-color: gray;
+  color: #edffff;
+  font-size: 12px;
+}
+.suit-base-settings tbody {
+  display: table-row-group;
+  vertical-align: middle;
+  border-color: inherit;
+}
+.suit-base-settings tr {
+  display: table-row;
+  vertical-align: inherit;
+  border-color: inherit;
+}
+.suit-base-settings td {
+  display: table-cell;
+  vertical-align: inherit;
+}
+.suit-base-settings table tr td:first-child {
+  width: 105px;
+}
+.suit-base-settings table tr td:last-child {
+  width: 15px;
+}
+.suit-base-settings input[type=number] {
+  width: 45px;
+}

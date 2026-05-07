@@ -1,0 +1,70 @@
+$bs-panels-width: 333px;
+$bs-panels-offset: 38px;
+$bs-panels-height: 1003px;
+$bs-panels-middle-height: 153px;
+// 屏幕背景色
+$bs-backgroundColor: rgba(9, 17, 28, 0.8);
+// 大屏左右盒子的背景色
+$bs-boxColor: rgba(20, 28, 35, 0.8);
+
+//字体
+$bs-HuXiaoBo-NanShen: 'HuXiaoBo-NanShen';
+$bs-PingFang-SC-Medium: 'PingFang SC-Medium';
+$bs-PingFang-DemiLight: 'PingFang DemiLight';
+$bs-PangMenZhengDao: 'PangMenZhengDao';
+$bs-PingFang-light: 'PingFang SC-light';
+
+// 设置在el-table 父元素
+.big-page-table {
+  :deep(.el-table--border .el-table__inner-wrapper tr:first-child th:first-child .cell) {
+    padding: 0 12px !important;
+  }
+  :deep(.el-table--border .el-table__inner-wrapper tr td:first-child .cell) {
+    padding: 0 12px !important;
+  }
+  :deep(.el-table th) {
+    background: transparent !important;
+  }
+  :deep(.el-table--enable-row-hover .el-table__body tr:hover > td.el-table__cell) {
+    background: transparent !important;
+    color: white;
+  }
+  :deep(.el-table--border .el-table__inner-wrapper tr td:last-child) {
+    color: white;
+  }
+  :deep(.el-table--border .el-table__cell) {
+    border-right: 1px solid #21598e !important;
+  }
+  :deep(.el-table) {
+    background: transparent;
+    border: 1px solid #21598e !important;
+    td.el-table__cell,
+    th.el-table__cell {
+      border-width: 1.5px;
+      border-color: #21598e;
+      border-radius: 0;
+      font-family: $bs-PingFang-SC-Medium;
+    }
+    .el-table__body-wrapper {
+      tr {
+        background: transparent !important;
+        color: white;
+      }
+    }
+    .el-table__header {
+      th,
+      tr {
+        background: rgba(6, 27, 53, 0.5);
+      }
+      .cell {
+        color: #adbcd4;
+        font-weight: 500 !important;
+      }
+    }
+  }
+}
+
+:export {
+  panelsWidth: $bs-panels-width;
+  panelsOffset: $bs-panels-offset;
+}

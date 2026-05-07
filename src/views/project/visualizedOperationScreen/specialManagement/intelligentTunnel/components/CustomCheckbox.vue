@@ -1,0 +1,89 @@
+<template>
+  <div>
+    <div class="disfr ac">
+      <div v-for="(item, index) in options" :key="index">
+        <div class="disfr ac mr10">
+          <img :src="item.image" alt="item.label" class="checkbox-image" />
+          <el-checkbox
+            v-model="checkedItems[item.value]"
+            @change="handleCheckboxChange"
+            :label="item.value"
+          >
+            {{ item.label }}
+          </el-checkbox>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<script setup>
+import { ref, watch } from 'vue';
+import { ElCheckbox } from 'element-plus';
+
+// 定义接收的props
+const props = defineProps({
+  label: {
+    type: String,
+    required: true
+  },
+  options: {
+    type: Array,
+    required: true
+  }
+});
+
+// 定义返回给父组件的方法
+const emit = defineEmits(['update:checked']);
+
+// 定义勾选项的状态
+const checkedItems = ref({});
+
+// 监听options的改变，确保checkedItems的初始状态正确
+watch(
+  () => props.options,
+  newOptions => {
+    newOptions.forEach(option => {
+      if (!checkedItems.value[option.value]) {
+        checkedItems.value[option.value] = false;
+      }
+    });
+  },
+  { immediate: true }
+);
+
+// 复选框状态改变时触发的方法
+const handleCheckboxChange = () => {
+  const checkedValues = Object.keys(checkedItems.value).filter(
+    key => checkedItems.value[key]
+  );
+  emit('update:checked', checkedValues);
+};
+</script>
+
+<style scoped lang="scss">
+.disfr {
+  display: flex;
+}
+.ac {
+  align-items: center;
+}
+.mr10{
+  margin-right: 10px;
+}
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.checkbox-image {
+  width: 20px;
+  height: 20px;
+  // margin-right: 10px;
+}
+
+.el-checkbox {
+  margin-left: 10px;
+}
+</style>

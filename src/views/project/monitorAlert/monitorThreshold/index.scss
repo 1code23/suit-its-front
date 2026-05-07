@@ -1,0 +1,45 @@
+.container {
+    display: flex;
+  }
+  
+  .left-panel {
+    width: 300px;
+    border-right: 1px solid #ccc;
+    padding-top: 10px;
+  }
+  
+  .right-panel {
+    flex: 1;
+    padding: 0 10px;
+  }
+  
+  .filters {
+    // display: flex;
+    margin-bottom: 10px;
+  }
+  
+  .infinite-scroll-list {
+    // height: calc(100vh - 420px);
+    // height: 80vh;
+    overflow-y: auto;
+  }
+  
+  .item {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+  }
+  .rotate-icon {
+    transform: rotate(90deg);
+    display: inline-block; /* 确保图标可以正常显示 */
+  }
+  .selected {
+    background-color: #409EFF; 
+    color: white; 
+  }
+  .item-name {
+    white-space: nowrap; /* 文本不换行 */
+    overflow: hidden; /* 溢出隐藏 */
+    text-overflow: ellipsis; /* 省略号处理 */
+    max-width: 150px; /* 设置最大宽度 */
+    display: inline-block; /* 使文本块生效 */
+  }

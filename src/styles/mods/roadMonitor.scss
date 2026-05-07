@@ -1,0 +1,119 @@
+.between {
+  justify-content: space-between;
+}
+.mgt20 {
+  margin-top: 10px;
+}
+.m-title {
+  line-height: 20px;
+  font-size: 14px;
+  color: #333;
+  font-weight: normal;
+  font-family: Microsoft YaHei, Microsoft YaHei-Regular;
+}
+.m-title-r {
+  font-size: 12px;
+  .stat {
+    height: 18px;
+    line-height: 18px;
+    background: rgba(255,74,74,0.19);
+    border: 1px solid #ff4a4a;
+    border-radius: 3px;
+    padding: 0 2px;
+    color: #ff4a4a;
+  }
+}
+.container {
+  .alarmHandleLab {
+    font-size: 12px;
+    font-weight: normal;
+    font-family: Microsoft YaHei, Microsoft YaHei-Regular;
+    color: #8c8c8c;
+    margin-right: 50px;
+    float: left;
+    line-height: 32px;
+  }
+}
+.baseInfo-row {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 0;
+}
+.baseInfo-item {
+  font-size: 12px;
+  font-family: Microsoft YaHei, Microsoft YaHei-Regular;
+  font-weight: 400;
+  line-height: 19px;
+  width: 34%;
+  position: relative;
+}
+.baseInfo-item::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 1px;
+  height: 34px;
+  background-color: #d9d9d9;
+  margin-right: 10px;
+}
+.baseInfo-item:last-child::after {
+  display: none;
+}
+.baseInfo-item-title {
+  font-size: 12px;
+  font-family: Microsoft YaHei, Microsoft YaHei-Regular;
+  font-weight: 400;
+  text-align: left;
+  color: #8c8c8c;
+  line-height: 19px;
+}
+.baseInfo-item-status {
+  padding: 2px 6px;
+  font-size: 12px;
+  color: #fff;
+  background-color: var(--el-color-danger);
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+::v-deep .el-drawer .el-drawer__header {
+  margin: 0;
+  padding: 0;
+  padding-left: 20px;
+  height: 50px;
+  line-height: 50px;
+  background: #fafafa;
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+}
+::v-deep .el-radio .el-radio__label {
+  font-size: 12px;
+}
+:deep(.m-card-tabs) {
+  .el-tabs__header {
+    margin: 0;
+  }
+  .el-tabs__header .el-tabs__nav-wrap .el-tabs__item {
+    width: auto;
+  }
+  .el-tabs__nav-wrap::after {
+    display: none;
+  }
+  .el-tabs__active-bar {
+    bottom: 7px;
+  }
+}
+:deep(.score-rank-table) {
+    .el-table--border .el-table__inner-wrapper tr:first-child th:first-child .cell {
+        padding: 0 12px !important;
+    }
+    .el-table--border .el-table__inner-wrapper tr td:first-child .cell {
+        padding: 0 12px !important;
+    }
+    .el-table--border .el-table__inner-wrapper tr td:last-child {
+        color: var(--el-text-color-regular);
+    }
+}

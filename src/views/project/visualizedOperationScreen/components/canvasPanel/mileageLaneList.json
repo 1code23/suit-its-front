@@ -1,0 +1,18 @@
+{
+    "list":[
+      {
+        "endNumber": "K140+784",
+        "id": 109,
+        "spaceTypeName": "通道",
+        "startNumber": "K140+784",
+        "subComponentName": "隧道1"
+      },
+      {
+        "endNumber": "K10+37.529",
+        "id": 110,
+        "spaceTypeName": "通道",
+        "startNumber": "K10+37.529",
+        "subComponentName": "隧道2"
+      }
+    ]
+}

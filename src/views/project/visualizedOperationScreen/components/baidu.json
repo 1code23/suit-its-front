@@ -1,0 +1,87 @@
+[
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        111.325418,
+        22.019414
+      ]
+    },
+    "properties": {
+      "name": "北京西北民俗快捷酒店(圆明园清华大学店)1",
+      "address": "北京市海淀区北大街42号",
+      "province": "北京市",
+      "city": "北京市",
+      "area": "海淀区"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        111.257299,
+        22.050175
+      ]
+    },
+    "properties": {
+      "name": "北京秋峰阁洗浴宾馆2",
+      "address": "西北旺付家窑17号",
+      "province": "北京市",
+      "city": "北京市",
+      "area": "海淀区"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        111.257290,
+        22.050170
+      ]
+    },
+    "properties": {
+      "name": "全季酒店(北京军博地铁站店)3",
+      "address": "羊坊店路11号",
+      "province": "北京市",
+      "city": "北京市",
+      "area": "海淀区"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        110.257290,
+        22.050170
+      ]
+    },
+    "properties": {
+      "name": "全季酒店(北京军博地铁站店)4",
+      "address": "羊坊店路11号",
+      "province": "北京市",
+      "city": "北京市",
+      "area": "海淀区"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        110.257290,
+        22.080170
+      ]
+    },
+    "properties": {
+      "name": "全季酒店(北京军博地铁站店)5",
+      "address": "羊坊店路11号",
+      "province": "北京市",
+      "city": "北京市",
+      "area": "海淀区"
+    }
+  }
+]

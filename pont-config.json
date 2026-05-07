@@ -1,0 +1,9 @@
+{
+  "originUrl": "https://tech.suitbim.com/its-web/v2/api-docs",
+  "templatePath": "./pontTemplate",
+  "outDir": "./services",
+  "mocks": {
+    "enable": true
+  },
+  "templateType": "hooks"
+}

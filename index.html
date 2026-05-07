@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="vue-element-admin的vue3升级版本" />
+    <meta name="keywords" content="vue-element-admin,vue3-element-admin" />
+    <title>智慧交通平台</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+    <!-- bim引擎 -->
+    <script type="text/javascript" src="/js/BIMRUN/bimrun-engine.config.js"></script>
+    <script type="text/javascript" src="/js/BIMRUN/bimrun-engine-v3.7.js"></script>
+    <!-- gltf-viewer的组件用于预览模型构件 -->
+    <script type="text/javascript" src="/js/optimize/bundle.js"></script>
+    <!-- 高德地图 -->
+<!--     <script type="text/javascript" src="https://webapi.amap.com/maps?v=1.4.8&key=6f547addbbc6f8bfeaf8e7841cf7dd92&plugin=AMap.Autocomplete"></script>-->
+     <script type="text/javascript" src="https://webapi.amap.com/maps?v=1.4.8&key=5e6cce7cdb4c9368dc07c3ac091cefb2&plugin=AMap.Autocomplete,Map3D"></script>
+    <!-- 百度地图(https版本) -->
+    <script type="text/javascript" src="https://api.map.baidu.com/api?v=3.0&ak=wigEXz085mi4KmfW20kgruLf8fHhMlQX&s=1"></script>
+    <script src="https://code.bdstatic.com/npm/mapvgl@1.0.0-beta.189/dist/mapvgl.min.js"></script>
+    <!-- 百度地图(http版本) -->
+    <!-- <script type="text/javascript" src="http://api.map.baidu.com/api?v=3.0&ak=wigEXz085mi4KmfW20kgruLf8fHhMlQX"></script> -->
+    <!-- krpano -->
+    <script type="text/javascript" src="/js/krpano/krpano.js"></script>
+    <!-- 百度地图 BMapGL -->
+    <script type="text/javascript" src="https://api.map.baidu.com/api?v=3.0&ak=wigEXz085mi4KmfW20kgruLf8fHhMlQX&s=1&type=webgl"></script>
+    <script src="//unpkg.com/@bmapgl-plugin/cluster"></script>
+<script src="https://unpkg.com/@bmapgl-plugin/cluster"></script>
+<script src="https://unpkg.com/mapv@2.0.29/dist/mapv.min.js"></script>
+<script type="text/javascript" src="https://api.map.baidu.com/library/MarkerClusterer/1.2/src/MarkerClusterer_min.js"></script>
+<script type="text/javascript" src="https://api.map.baidu.com/library/Cluster/1.2/src/Cluster_min.js"></script>
+    <script src="//mapopen-pub-jsapi.cdn.bcebos.com/static/js/bjpoi.js"></script>
+    <script type="text/javascript" src="https://api.map.baidu.com/library/LuShu/gl/src/LuShu_min.js"></script>
+    <!-- <script src="https://unpkg.com/mapvgl@1.0.0-beta.124/dist/mapvgl.min.js"></script> -->
+<!-- 轨迹动画扩展库（关键） -->
+<!-- <script type="text/javascript" src="https://unpkg.com/@bmapgl-plugin/track"></script> -->
+<!-- 辅助轨迹资源（可选，根据需要引入） -->
+<!-- <script type="text/javascript" src="https://mapopen-pub-jsapi.bj.bcebos.com/jsapiGlgeo/track.js"></script> -->
+  </body>
+</html>

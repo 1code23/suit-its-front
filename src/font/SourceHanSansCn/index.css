@@ -1,0 +1,27 @@
+@font-face {
+  font-family: 'Source Han Sans CN-Regular';
+  src: url('./SOURCEHANSANSCN-REGULAR.OTF');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Source Han Sans CN-Bold';
+  src: url('./SOURCEHANSANSCN-BOLD.OTF');
+  font-weight: bold;
+  font-style: bold;
+}
+
+@font-face {
+  font-family: 'Source Han Sans CN-Heavy';
+  src: url('./SOURCEHANSANSCN-HEAVY.OTF');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Source Han Sans CN-Light';
+  src: url('./SOURCEHANSANSCN-LIGHT.OTF');
+  font-weight: normal;
+  font-style: normal;
+}

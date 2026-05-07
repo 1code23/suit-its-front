@@ -1,0 +1,15 @@
+{
+  "outDir": "../src/api",
+  "origins": [
+    {
+      "originUrl": "http://localhost:5227/its-web/v2/api-docs",
+      "name": "api",
+      "usingMultipleOrigins": true
+    }
+  ],
+  "mocks": {
+    "enable": true,
+    "port": 8081
+  },
+  "templatePath": "./pont-template"
+}

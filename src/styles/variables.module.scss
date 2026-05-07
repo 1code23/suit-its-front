@@ -1,0 +1,58 @@
+
+// sidebar
+$menuText: var(--menuText);
+$menuTextDeep:var(--menuTextDeep);
+$menuActiveText: var(--menuActiveText);
+$menuActiveTextDeep:var(--menuActiveTextDeep);
+//$subMenuActiveText: #f4f4f5; //https://github.com/ElemeFE/element/issues/12951
+$subMenuActiveText:var(--subMenuActiveText); //https://github.com/ElemeFE/element/issues/12951
+$subMenuActiveTextDeep: var(--subMenuActiveTextDeep); //https://github.com/ElemeFE/element/issues/12951
+//$menuBg: linear-gradient(180deg, #1B61BC 0%, #2979D4 61%, #2286EC 100%);
+$menuBg:var(--menuBg);
+$menuBgDeep:var(--menuBgDeep);
+$menuBgCon:var(--menuBgCon);
+$menuBgConDeep:var(--menuBgConDeep);
+$menuBorderLeft:var(--menuBorderLeft);
+$menuBorderLeftDeep:var(--menuBorderLeftDeep);
+$menuTopBg:var(--menuTopBg);
+$menuTopBgDeep:var(--menuTopBgDeep);
+
+// $menuActiveBg: var(--el-color-primary-light-8);
+$menuActiveBg:var(--menuActiveBg);
+$menuActiveBgDeep:var(--menuActiveBgDeep);
+//$menuActiveBg: linear-gradient(to right, rgba(10, 147, 255, 0.14),rgba(71, 181, 255, 0.81), rgba(0, 192, 255, 0));
+$menuPopup:var(--menuPopup);
+$menuHover:var(--menuHover); // 没用到
+$subMenuBg:var(--subMenuBg); // 没用到
+$subMenuHover:var(--subMenuHover); // 没用到
+$sideBarWidth:var(--sideBarWidth);
+$sideBarHeight:var(--sideBarHeight);
+
+
+
+$box-shadow-primary:var(--box-shadow-primary);
+$box-shadow-bar:var(--box-shadow-bar);
+$box-shadow-button:var(--box-shadow-button);
+$box-shadow-tab:var(--box-shadow-tab);
+$box-shadow-page:var(--box-shadow-page);
+
+// the :export directive is the magic sauce for webpack
+// https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass
+:export {
+  menuText: $menuText;
+  menuActiveText: $menuActiveText;
+  subMenuActiveText: $subMenuActiveText;
+  menuBg: $menuBg;
+  menuActiveBg: $menuActiveBg;
+  menuPopup: $menuPopup;
+  menuHover: $menuHover;
+  subMenuBg: $subMenuBg;
+  subMenuHover: $subMenuHover;
+  sideBarWidth: $sideBarWidth;
+  sideBarHeight: $sideBarHeight;
+  boxShadowPrimary: $box-shadow-primary;
+  boxShadowBar: $box-shadow-bar;
+  boxShadowButton: $box-shadow-button;
+  boxShadowTab: $box-shadow-tab;
+  boxShadowPage: $box-shadow-page;
+}

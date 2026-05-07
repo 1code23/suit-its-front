@@ -1,0 +1,44 @@
+
+// sidebar
+:root{
+  --menuText: #262626;
+  --menuTextDeep: white;
+  --menuActiveText: var(--el-color-primary);
+  --menuActiveTextDeep: white;
+  --subMenuActiveText: var(--el-color-primary); //https://github.com/ElemeFE/element/issues/12951
+  --subMenuActiveTextDeep: white; //https://github.com/ElemeFE/element/issues/12951
+  --menuBg: white;
+  --menuBgDeep: #1C335D;
+  --menuBgCon: #DBE4FF;
+  --menuBgConDeep: #20417C;
+  --menuBorderLeft:var(--el-color-primary);
+  --menuBorderLeftDeep:#00ECFE;
+  --menuTopBg:#3059DA;
+  --menuTopBgDeep:transparent;
+  
+  --menuActiveBg: #B8C9FF;
+  --menuActiveBgDeep: rgba(184,201,255,0.30);;
+  --menuPopup: linear-gradient(180deg, #1A5FB9 0%, #2979D4 61%, #2286EC 100%);
+  --menuHover: #263445; // 没用到
+  --subMenuBg: #1f2d3d; // 没用到
+  --subMenuHover: #001528; // 没用到
+  --sideBarWidth: 220px;
+  --sideBarHeight: 50px;
+  
+  
+  
+  --box-shadow-primary: rgba(0, 0, 0, 0.16);
+  --box-shadow-bar: rgba(0, 21, 41, 0.16);
+  --box-shadow-button: rgba(24, 144, 255, 0.38);
+  --box-shadow-tab: rgba(202, 210, 229, 1);
+  --box-shadow-page: rgba(220, 231, 248, 1);
+
+
+  
+  // elementVar 文件变量
+  --icon-color-default:#8A969C;
+  --icon-color-dark:#707981;
+  --icon-color-darker:#72727E;
+  --icon-color-light:#FFFFFF
+}
+

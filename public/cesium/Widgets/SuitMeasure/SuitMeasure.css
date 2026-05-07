@@ -1,0 +1,93 @@
+/* packages/widgets/Source/SuitMeasure/SuitMeasure.css */
+.suit-measure {
+  padding: 12px 6px;
+  visibility: hidden;
+  position: absolute;
+  top: 38px;
+  background-color: rgba(38, 38, 38, 0.75);
+  border: 1px solid #444;
+  right: 2px;
+  width: 300px;
+  border-radius: 6px;
+  transform: scale(0.01);
+  transform-origin: 234px -10px;
+  transition: visibility 0s 0.25s, transform 0.25s ease-in;
+}
+.suit-measure-button {
+  position: absolute;
+  right: 15px;
+  height: 26px;
+  padding-left: 5px;
+  background: #4E95FF;
+  border-color: #4E95FF;
+  border-radius: 4px 4px 4px 4px;
+  border-right: 6px;
+  border-bottom: 6px;
+  color: #FFFFFF;
+  text-align: center;
+  line-height: 20px;
+}
+.suit-measure-img {
+  margin-left: 3px;
+  padding: 3px;
+  width: 20px;
+  height: 20px;
+  background-color: transparent;
+}
+.suit-measure-img:hover {
+  background-color: #4E95FF;
+  border-radius: 4px 4px 4px 4px;
+}
+.suit-measure-img-selected {
+  background-color: #4E95FF;
+  border-radius: 4px 4px 4px 4px;
+}
+.suit-measure-visible {
+  visibility: visible;
+  transform: scale(1);
+  transition: transform 0.25s ease-out;
+}
+.suit-measure-title {
+  display: block;
+  font-family: sans-serif;
+  font-size: 11pt;
+  text-align: left;
+  color: #edffff;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #aaa;
+}
+.suit-measure-subtitle {
+  display: block;
+  font-family: sans-serif;
+  font-size: 11pt;
+  text-align: left;
+  color: #edffff;
+  padding-bottom: 5px;
+  margin-left: 12px;
+}
+.suit-measure table {
+  display: table;
+  border-collapse: separate;
+  box-sizing: border-box;
+  text-indent: initial;
+  border-spacing: 2px;
+  border-color: gray;
+  color: #edffff;
+  font-size: 12px;
+  margin-left: 14px;
+}
+.suit-measure tbody {
+  display: table-row-group;
+  vertical-align: middle;
+  border-color: inherit;
+}
+.suit-measure tr {
+  display: table-row;
+  vertical-align: inherit;
+  border-color: inherit;
+}
+.suit-measure td {
+  display: table-cell;
+  vertical-align: inherit;
+}

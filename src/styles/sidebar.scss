@@ -1,0 +1,411 @@
+#app {
+  .main-container {
+    min-height: calc(100% - 50px);
+    transition: margin-left 0.28s;
+    margin-left: $sideBarWidth;
+    position: relative;
+  }
+  .main-container-nosidebar {
+    min-height: calc(100% - 50px);
+    transition: margin-left 0.28s;
+    margin-left: 0;
+    position: relative;
+  }
+  .app-container {
+    padding-top: 0;
+  }
+  .sidebar-container {
+    transition: width 0.28s;
+    width: $sideBarWidth !important;
+    background: $menuBg;
+    height: calc(100% - 60px);
+    position: absolute;
+    font-size: 0px;
+    top: 50px;
+    bottom: 0;
+    left: 0;
+ 
+    // .slider-top{
+    //   background:$menuTopBg;
+    //   // position:absolute;
+    //   // width:100%;
+    //   // top:-50px;
+    // }
+    // reset element-ui css
+    .horizontal-collapse-transition {
+      transition: 0s width ease-in-out, 0s padding-left ease-in-out,
+        0s padding-right ease-in-out;
+    }
+
+    .scrollbar-wrapper {
+      overflow-x: hidden !important;
+    }
+
+    .el-menubg {
+      position: absolute;
+      bottom: 0;
+      width: 230px;
+      background: no-repeat url(../assets/img/menubg.png);
+      // background-size: 100% 100%;
+      min-height: 340px;
+      opacity: 1;
+    }
+
+    .el-scrollbar__bar.is-vertical {
+      right: 0px;
+    }
+
+    .el-scrollbar {
+      height: 100%;
+      z-index: 9;
+    }
+
+    .is-horizontal {
+      display: none;
+    }
+
+    a {
+      display: inline-block;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .svg-icon {
+      margin-right: 16px;
+    }
+
+    .sub-el-icon {
+      margin-right: 12px;
+      margin-left: -2px;
+    }
+
+    .el-menu {
+      height: 100%;
+      width: 100% !important;
+     
+      .el-menu-item, .el-sub-menu__title, .submenu-title-noDropdown {
+        color: $menuText !important;
+      }
+      .el-sub-menu{
+        &.is-opened{
+          .el-sub-menu__title,.el-menu--inline{
+            background:$menuBgCon!important;
+          }
+        }
+      }
+    }
+
+    .el-sub-menu__title, .submenu-title-noDropdown {
+      height: $sideBarHeight !important;
+    }
+
+    // menu hover
+    .submenu-title-noDropdown,
+    .el-sub-menu .el-menu-item,
+    .el-sub-menu__title {
+      &.is-active {
+        background-color: $menuActiveBg !important;
+        color: $menuActiveText !important;
+        font-weight: bold;
+        border-radius: 4px;
+        // border-left:4px solid #4f7aff
+        &::before {
+          content:'';
+          width: 4px;
+          height: 50px;
+          position: absolute;
+          right:0px;
+          top:0px;
+          display: inline-block;
+          background: $menuBorderLeft;
+          border-radius: 4px 0px 0px 4px;
+        }
+      }
+
+      background-color: transparent !important;
+
+      // &::before {
+      //   display: none !important;
+      // }
+    }
+    .is-active > .el-sub-menu__title {
+      color: $subMenuActiveText !important;
+    }
+
+    & .nest-menu .el-sub-menu > .el-sub-menu__title,
+    & .el-sub-menu .el-menu-item {
+      min-width: $sideBarWidth !important;
+      height: $sideBarHeight;
+    }
+
+    & .nest-menu .el-menu-item{
+      font-size: 12px !important;
+    }
+  }
+
+  .sidebar-container-project {
+    transition: width 0.28s;
+    width: $sideBarWidth !important;
+    background: $menuBgDeep;
+    height: calc(100% - 50px);
+    position: absolute;
+    font-size: 0px;
+    top: 50px;
+    bottom: 0;
+    left: 0;
+    // .slider-top{
+    //   background:$menuTopBgDeep;
+    //   // position:absolute;
+    //   // width:100%;
+    //   // top:-50px;
+    // }
+    // reset element-ui css
+    .horizontal-collapse-transition {
+      transition: 0s width ease-in-out, 0s padding-left ease-in-out,
+      0s padding-right ease-in-out;
+    }
+
+    .scrollbar-wrapper {
+      overflow-x: hidden !important;
+    }
+
+    .el-menubg {
+      position: absolute;
+      bottom: 0;
+      width: 230px;
+      background: no-repeat url(../assets/img/menubg-project.png);
+      // background-size: 100% 100%;
+      min-height: 272px;
+      opacity: 1;
+    }
+
+    .el-scrollbar__bar.is-vertical {
+      right: 0px;
+    }
+
+    .el-scrollbar {
+      height: 100%;
+      z-index: 9;
+    }
+
+    .is-horizontal {
+      display: none;
+    }
+
+    a {
+      display: inline-block;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .svg-icon {
+      margin-right: 16px;
+    }
+
+    .sub-el-icon {
+      margin-right: 12px;
+      margin-left: -2px;
+    }
+
+    .el-menu {
+      height: 100%;
+      width: 100% !important;
+      .el-menu-item, .el-sub-menu__title, .submenu-title-noDropdown {
+        color: $menuTextDeep !important;
+      }
+      .el-sub-menu{
+        &.is-opened{
+          .el-sub-menu__title,.el-menu--inline{
+            background:$menuBgConDeep!important;
+          }
+        }
+      }
+    }
+
+    .el-sub-menu__title, .submenu-title-noDropdown {
+      height: $sideBarHeight !important;
+    }
+
+    // menu hover
+    .submenu-title-noDropdown,
+    .el-sub-menu .el-menu-item,
+    .el-sub-menu__title {
+      &.is-active {
+        background-color: $menuActiveBgDeep !important;
+        color: $menuActiveTextDeep !important;
+        font-weight: bold;
+        &::before {
+          content:'';
+          width: 4px;
+          height: 50px;
+          position: absolute;
+          right:0px;
+          top:0px;
+          display: inline-block;
+          background: $menuBorderLeftDeep;
+          border-radius: 4px 0px 0px 4px;
+        }
+      }
+
+      background-color: transparent !important;
+
+      // &::before {
+      //   display: none !important;
+      // }
+    }
+    .is-active > .el-sub-menu__title {
+      color: $subMenuActiveTextDeep !important;
+    }
+
+    & .nest-menu .el-sub-menu > .el-sub-menu__title,
+    & .el-sub-menu .el-menu-item {
+      min-width: $sideBarWidth !important;
+      height: $sideBarHeight;
+    }
+
+    & .nest-menu .el-menu-item{
+      font-size: 12px !important;
+    }
+  }
+
+  .hideSidebar {
+    .sidebar-container {
+      width: 54px !important;
+      .svg-icon {
+        margin-right: -7px;
+      }
+    }
+    .sidebar-container-project{
+      width: 54px !important;
+      .svg-icon {
+        margin-right: -7px;
+      }
+    }
+
+    .main-container {
+      margin-left: 54px;
+    }
+
+    .submenu-title-noDropdown {
+      padding: 0 !important;
+      position: relative;
+
+      .el-tooltip {
+        padding: 0 !important;
+
+        .svg-icon {
+          margin-left: 20px;
+        }
+
+        .sub-el-icon {
+          margin-left: 19px;
+        }
+      }
+    }
+
+    .el-sub-menu {
+      overflow: hidden;
+
+      & > .el-sub-menu__title {
+        padding: 0 !important;
+
+        .svg-icon {
+          margin-left: 20px;
+        }
+
+        .sub-el-icon {
+          margin-left: 19px;
+        }
+
+        .el-sub-menu__icon-arrow {
+          display: none;
+        }
+      }
+    }
+
+    .el-menu--collapse {
+      .el-sub-menu {
+        & > .el-sub-menu__title {
+          & > span {
+            height: 0;
+            width: 0;
+            overflow: hidden;
+            visibility: hidden;
+            display: inline-block;
+          }
+        }
+      }
+    }
+  }
+
+  .el-menu--collapse .el-menu .el-sub-menu {
+    min-width: $sideBarWidth !important;
+  }
+
+  // mobile responsive
+  .mobile {
+    .main-container {
+      margin-left: 0px;
+    }
+
+    .sidebar-container,.sidebar-container-project {
+      transition: transform 0.28s;
+      width: $sideBarWidth !important;
+    }
+
+    &.hideSidebar {
+      .sidebar-container,.sidebar-container-project {
+        pointer-events: none;
+        transition-duration: 0.3s;
+        transform: translate3d(-$sideBarWidth, 0, 0);
+      }
+    }
+  }
+
+  .withoutAnimation {
+    .main-container,
+    .sidebar-container,.sidebar-container-project {
+      transition: none;
+    }
+  }
+}
+
+// when menu collapsed
+.el-menu--vertical {
+  & > .el-menu {
+    .svg-icon {
+      margin-right: 16px;
+    }
+    .sub-el-icon {
+      margin-right: 12px;
+      margin-left: -2px;
+    }
+  }
+
+  // the scroll bar appears when the subMenu is too long
+  > .el-menu--popup {
+    max-height: 100vh;
+    overflow-y: auto;
+    background: $menuPopup;
+    border-radius: 4px;
+    // border-radius: 8px;
+
+    // 主题风格切换时暂时注释
+    // &::-webkit-scrollbar-track-piece {
+    //   background: #d3dce6;
+    // }
+
+    // &::-webkit-scrollbar {
+    //   width: 6px;
+    // }
+
+    // &::-webkit-scrollbar-thumb {
+    //   background: #99a9bf;
+    //   border-radius: 20px;
+    // }
+  }
+}
+
+.el-popper.is-light {
+  border: none;
+}

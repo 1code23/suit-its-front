@@ -1,0 +1,13 @@
+{
+    "list":[
+        {
+          "endTheStation": "K141+767.643",
+          "id": 49,
+          "name": "阳信高速",
+          "code": "TDG",
+          "nodeWhichBelongs": "8",
+          "serviceLife": "4",
+          "startTheStation": "K1+037.529"
+        }
+      ]
+}

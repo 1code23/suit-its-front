@@ -1,0 +1,172 @@
+/* packages/widgets/Source/SuitClippings/SuitClippings.css */
+.suit-clippings {
+  padding: 12px 6px;
+  visibility: hidden;
+  position: absolute;
+  top: 38px;
+  background-color: rgba(38, 38, 38, 0.75);
+  border: 1px solid #444;
+  right: 2px;
+  width: 300px;
+  border-radius: 6px;
+  transform: scale(0.01);
+  transform-origin: 234px -10px;
+  transition: visibility 0s 0.25s, transform 0.25s ease-in;
+}
+.suit-clippings-img {
+  margin-left: 3px;
+  padding: 3px;
+  width: 20px;
+  height: 20px;
+}
+.suit-clippings-img-selected {
+  margin-left: 3px;
+  padding: 3px;
+  width: 20px;
+  height: 20px;
+  background-color: #4E95FF;
+  border-radius: 4px 4px 4px 4px;
+}
+.suit-clippings-img:hover {
+  background-color: #4E95FF;
+  border-radius: 4px 4px 4px 4px;
+}
+.suit-clippings-visible {
+  visibility: visible;
+  transform: scale(1);
+  transition: transform 0.25s ease-out;
+}
+.suit-clippings-title {
+  display: block;
+  font-family: sans-serif;
+  font-size: 11pt;
+  text-align: left;
+  color: #edffff;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #aaa;
+}
+.suit-clippings-subtitle {
+  display: block;
+  font-family: sans-serif;
+  font-size: 11pt;
+  text-align: left;
+  color: #edffff;
+  padding-bottom: 5px;
+  margin-left: 12px;
+}
+.suit-clippings table {
+  display: table;
+  border-collapse: separate;
+  box-sizing: border-box;
+  text-indent: initial;
+  border-spacing: 2px;
+  border-color: gray;
+  color: #edffff;
+  font-size: 12px;
+  margin-left: 14px;
+}
+.suit-clippings tbody {
+  display: table-row-group;
+  vertical-align: middle;
+  border-color: inherit;
+}
+.suit-clippings tr {
+  display: table-row;
+  vertical-align: inherit;
+  border-color: inherit;
+}
+.suit-clippings td {
+  display: table-cell;
+  vertical-align: inherit;
+}
+input[type=checkbox].switch {
+  outline: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  position: relative;
+  width: 46px;
+  height: 20px;
+  background: #ccc;
+  border-radius: 10px;
+  transition: border-color .3s, background-color .3s;
+  float: right;
+}
+input[type=checkbox].switch::after {
+  content: "";
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0,
+    0,
+    2px,
+    #999;
+  transition: .4s;
+  top: 2px;
+  position: absolute;
+  left: 2px;
+}
+input[type=checkbox].switch:checked {
+  background: #4F96F8;
+}
+input[type=checkbox].switch:checked::after {
+  content: "";
+  position: absolute;
+  left: 60%;
+  top: 2px;
+}
+.deatils-style {
+  border-collapse: separate;
+  box-sizing: border-box;
+  text-indent: initial;
+  border-spacing: 2px;
+  border-color: gray;
+  color: #edffff;
+  font-size: 12px;
+  margin-top: 14px;
+  margin-left: 10px;
+  padding-right: 20px;
+}
+summary {
+  padding: 4px 8px;
+  background-color: #777777;
+  border-radius: 4px 4px 4px 4px;
+}
+.deatils-style summary {
+  list-style: none;
+}
+.deatils-style summary::after {
+  content: "";
+  float: right;
+  width: 1em;
+  height: 1em;
+  margin: .2em 0 0 .5ch;
+  background: url(https://www.zhangxinxu.com/study/201801/arrow-on.svg) no-repeat;
+  background-size: 100% 100%;
+  transform: rotate(180deg);
+  transition: transform .2s;
+}
+.deatils-style:not([open]) summary::after {
+  margin-top: .25em;
+  transform: rotate(90deg);
+}
+.fold-title {
+  padding-right: 65px;
+}
+.clipping-button {
+  width: 60px;
+  height: 22px;
+  background: #4E95FF;
+  border-color: #4E95FF;
+  border-radius: 4px 4px 4px 4px;
+  border-right: 6px;
+  border-bottom: 6px;
+  color: #FFFFFF;
+  margin-top: 10px;
+  margin-right: 20px;
+  float: right;
+}

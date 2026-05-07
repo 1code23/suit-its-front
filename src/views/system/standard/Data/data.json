@@ -1,0 +1,861 @@
+{
+    "//" : "这是模型树的数据",
+    "sceneList": [
+        {
+            "bimCategoryId": 2,
+            "docId": 1,
+            "id": 1,
+            "name": "ypdq_px-分离工作集.rvt",
+            "projectId": 23,
+            "recordUpdateDate": 1664178390008,
+            "sceneId": 8573166,
+            "sceneVersion": 6,
+            "label": "ypdq_px-分离工作集.rvt",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        },
+        {
+            "bimCategoryId": 1,
+            "docId": 150,
+            "id": 2,
+            "majorType": "bridge",
+            "name": "qiaotou.rvt",
+            "phaseType": "developing",
+            "projectId": 23,
+            "recordCreateDate": 1663642497029,
+            "recordUpdateDate": 1676861910031,
+            "sceneId": 9013003,
+            "sceneVersion": 28,
+            "label": "qiaotou.rvt",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        },
+        {
+            "bimCategoryId": 4,
+            "code": "yinqiao",
+            "docId": 6,
+            "id": 3,
+            "majorType": "bridge",
+            "name": "yinqiao.rvt",
+            "phaseType": "preparing",
+            "projectId": 23,
+            "recordCreateDate": 1663730430179,
+            "recordUpdateDate": 1673252460015,
+            "sceneId": 8574003,
+            "sceneVersion": 27,
+            "label": "yinqiao.rvt",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        },
+        {
+            "bimCategoryId": 5,
+            "code": "zuochedao",
+            "docId": 4,
+            "id": 4,
+            "majorType": "bridge",
+            "name": "zuochedao.rvt",
+            "phaseType": "preparing",
+            "projectId": 23,
+            "recordCreateDate": 1663732437836,
+            "recordUpdateDate": 1664178630010,
+            "sceneId": 8574001,
+            "sceneVersion": 7,
+            "label": "zuochedao.rvt",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        },
+        {
+            "bimCategoryId": 2,
+            "docId": 5,
+            "id": 5,
+            "majorType": "bridge",
+            "name": "张度区间.rvt",
+            "phaseType": "developing",
+            "projectId": 23,
+            "recordCreateDate": 1663741310435,
+            "recordUpdateDate": 1668587280067,
+            "sceneId": 8574002,
+            "sceneVersion": 18,
+            "label": "张度区间.rvt",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        },
+        {
+            "bimCategoryId": 10,
+            "code": "xjdx",
+            "docId": 7,
+            "id": 6,
+            "majorType": "bridge",
+            "name": "三屯碑-新疆大学区间.rvt",
+            "phaseType": "developing",
+            "projectId": 23,
+            "recordCreateDate": 1664249918693,
+            "recordUpdateDate": 1664250510019,
+            "sceneId": 8591595,
+            "sceneVersion": 10,
+            "label": "三屯碑-新疆大学区间.rvt",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        },
+        {
+            "bimCategoryId": 10,
+            "code": "ZX2017",
+            "docId": 8,
+            "id": 7,
+            "majorType": "bridge",
+            "name": "14181800-ZX-SUIT-20220520.rvt",
+            "phaseType": " finished",
+            "projectId": 23,
+            "recordCreateDate": 1664250049239,
+            "recordUpdateDate": 1665996600050,
+            "sceneId": 8591687,
+            "sceneVersion": 17,
+            "label": "14181800-ZX-SUIT-20220520.rvt",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        },
+        {
+            "bimCategoryId": 10,
+            "code": "NQ2018",
+            "docId": 9,
+            "id": 8,
+            "majorType": "house",
+            "name": "南区度假酒店.rvt",
+            "phaseType": "developing",
+            "projectId": 23,
+            "recordCreateDate": 1664250214822,
+            "recordUpdateDate": 1664264580010,
+            "sceneId": 8591688,
+            "sceneVersion": 13,
+            "label": "南区度假酒店.rvt",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        },
+        {
+            "bimCategoryId": 10,
+            "code": "DL2019",
+            "docId": 10,
+            "id": 9,
+            "majorType": "bridge",
+            "name": "道路K8+93-K9+005.rvt",
+            "phaseType": "developing",
+            "projectId": 23,
+            "recordCreateDate": 1664250512123,
+            "recordUpdateDate": 1664252520015,
+            "sceneId": 8591690,
+            "sceneVersion": 12,
+            "label": "道路K8+93-K9+005.rvt",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        },
+        {
+            "bimCategoryId": 17,
+            "docId": 14,
+            "id": 16,
+            "majorType": "house",
+            "name": "tonghao.fbx",
+            "phaseType": " finished",
+            "projectId": 23,
+            "recordCreateDate": 1669606089770,
+            "recordUpdateDate": 1673252354722,
+            "sceneId": 8719488,
+            "sceneVersion": 26,
+            "label": "tonghao.fbx",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        },
+        {
+            "bimCategoryId": 3,
+            "code": "sfsdf",
+            "docId": 18,
+            "id": 18,
+            "majorType": "house",
+            "name": "南区度假酒店-e-2018.rvt",
+            "phaseType": "preparing",
+            "projectId": 23,
+            "recordCreateDate": 1669778526353,
+            "recordUpdateDate": 1669778790033,
+            "sceneId": 8734141,
+            "sceneVersion": 19,
+            "label": "南区度假酒店-e-2018.rvt",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        },
+        {
+            "bimCategoryId": 3,
+            "code": "xfzzzz",
+            "docId": 19,
+            "id": 19,
+            "majorType": "bridge",
+            "name": "小房子-2018.rvt",
+            "phaseType": "developing",
+            "projectId": 23,
+            "recordCreateDate": 1669778915351,
+            "recordUpdateDate": 1669779000078,
+            "sceneId": 8734143,
+            "sceneVersion": 20,
+            "label": "小房子-2018.rvt",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        },
+        {
+            "bimCategoryId": 10,
+            "code": "oo",
+            "docId": 22,
+            "id": 22,
+            "majorType": "house",
+            "name": "99999999.rvt",
+            "phaseType": "preparing",
+            "projectId": 23,
+            "recordCreateDate": 1669796788250,
+            "recordUpdateDate": 1669796940013,
+            "sceneId": 8735377,
+            "sceneVersion": 21,
+            "label": "99999999.rvt",
+            "isLeaf": true,
+            "level": 1,
+            "state": {
+                "isVisible": false
+            },
+            "disabled": true,
+            "type": "scene"
+        }
+    ],
+    "//" : "这是结构树的数据",
+    "addModelTreeData": [
+        {
+            "id": 1,
+            "leaf": false,
+            "name": "张度大桥",
+            "parent": true,
+            "type": "bim_category",
+            "level" : 1,
+            "entity": {
+                "code": "fHome",
+                "id": 3,
+                "leaf": false,
+                "name": "张度大桥",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            },
+            "children":[
+                {
+                    "id": 2,
+                    "leaf": false,
+                    "level" :2,
+                    "name": "浦东大桥",
+                    "children" : [
+                        {
+                            "id": 1,
+                            "leaf": true,
+                            "level" :3,
+                            "name": "锦秋"
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "leaf": false,
+                    "level":2,
+                    "name": "徐汇滨江",
+                    "children" : [
+                        {
+                            "id": 1,
+                            "leaf": true,
+                            "level" :3,
+                            "name": "广饶酒店"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "leaf": false,
+            "name": "双子桥",
+            "parent": true,
+            "level" : 1,
+            "type": "bim_category",
+            "entity": {
+                "code": "fHome",
+                "id": 3,
+                "leaf": false,
+                "name": "南陈路",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            },
+            "children":[
+                {
+                    "id": 5,
+                    "leaf": false,
+                    "name": "三唐桥"
+                },
+                {
+                    "id": 2,
+                    "leaf": false,
+                    "name": "石溪江"
+                }
+            ]
+        },
+        
+        {
+            "id": 4,
+            "leaf": false,
+            "name": "南陈路",
+            "level" : 1,
+            "parent": true,
+            "type": "bim_category",
+            "entity": {
+                "code": "fHome",
+                "id": 2,
+                "leaf": false,
+                "name": "南陈路",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            },
+            "children":[
+                {
+                    "id": 1,
+                    "leaf": true,
+                    "name": "香榭丽"
+                },
+                {
+                    "id": 2,
+                    "leaf": true,
+                    "name": "前滩"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "leaf": true,
+            "name": "南京路",
+            "level" : 1,
+            "parent": true,
+            "type": "bim_category",
+            "entity": {
+                "code": "fHome",
+                "id": 5,
+                "leaf": true,
+                "name": "南京路",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            }
+        },
+        {
+            "id": 6,
+            "leaf": false,
+            "name": "泮池",
+            "parent": true,
+            "level" : 1,
+            "type": "bim_category",
+            "entity": {
+                "code": "fHome",
+                "id": 6,
+                "leaf": true,
+                "name": "泮池",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            },
+            "children":[
+                {
+                    "id": 1,
+                    "leaf": true,
+                    "name": "枫丹白露"
+                },
+                {
+                    "id": 2,
+                    "leaf": true,
+                    "name": "南区度假酒店"
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "leaf": true,
+            "name": "建设大厦",
+            "parent": true,
+            "level" : 1,
+            "type": "bim_category",
+            "entity": {
+                "code": "fHome",
+                "id": 7,
+                "leaf": true,
+                "name": "建设大厦",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            }
+        },
+        {
+            "id": 8,
+            "leaf": true,
+            "name": "静秋路",
+            "parent": true,
+            "type": "bim_category",
+            "level" : 1,
+            "entity": {
+                "code": "fHome",
+                "id": 8,
+                "leaf": true,
+                "name": "建设大厦",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            }
+        },      
+        {
+            "id": 9,
+            "leaf": true,
+            "name": "格林威治",
+            "parent": true,
+            "type": "bim_category",
+            "level" : 1,
+            "entity": {
+                "code": "fHome",
+                "id": 9,
+                "leaf": true,
+                "name": "建设大厦",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            }
+        },
+        {
+            "id": 9,
+            "leaf": true,
+            "name": "杨浦大桥",
+            "parent": true,
+            "type": "bim_category",
+            "level" : 1,
+            "entity": {
+                "code": "fHome",
+                "id": 9,
+                "leaf": true,
+                "name": "建设大厦",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            }
+        },
+        {
+            "id": 9,
+            "leaf": true,
+            "name": "杨浦大桥",
+            "parent": true,
+            "type": "bim_category",
+            "level" : 1,
+            "entity": {
+                "code": "fHome",
+                "id": 9,
+                "leaf": true,
+                "name": "建设大厦",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            }
+        },
+        {
+            "id": 9,
+            "leaf": true,
+            "name": "杨浦大桥",
+            "parent": true,
+            "type": "bim_category",
+            "level" : 1,
+            "entity": {
+                "code": "fHome",
+                "id": 9,
+                "leaf": true,
+                "name": "建设大厦",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            }
+        },
+        {
+            "id": 9,
+            "leaf": true,
+            "name": "杨浦大桥",
+            "parent": true,
+            "type": "bim_category",
+            "level" : 1,
+            "entity": {
+                "code": "fHome",
+                "id": 9,
+                "leaf": true,
+                "name": "建设大厦",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            }
+        },
+        {
+            "id": 9,
+            "leaf": true,
+            "name": "杨浦大桥",
+            "parent": true,
+            "type": "bim_category",
+            "level" : 1,
+            "entity": {
+                "code": "fHome",
+                "id": 9,
+                "leaf": true,
+                "name": "建设大厦",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            }
+        },        {
+            "id": 9,
+            "leaf": true,
+            "name": "杨浦大桥",
+            "parent": true,
+            "type": "bim_category",
+            "level" : 1,
+            "entity": {
+                "code": "fHome",
+                "id": 9,
+                "leaf": true,
+                "name": "建设大厦",
+                "projectId": 23,
+                "recordUpdateDate": 1682659926330,
+                "treeId": "00011",
+                "treeLevel": 1
+            }
+        },
+        {
+            "id": 9,
+            "leaf": true,
+            "name": "路灯",
+            "parent": true,
+            "type": "bim_category",
+            "level" : 1
+        }
+    ],
+    "//" : "这是带有多选框和筛选的树形控件的数据",
+    "modelTreeData": [
+        {
+            "code": "ypdq",
+            "id": 1,
+            "leaf": false,
+            "name": "杨浦大桥",
+            "projectId": 23,
+            "recordUpdateDate": 1670834701154,
+            "treeId": 1,
+            "treeLevel": 1,
+            "type": "treeNode",
+            "majorType": "",
+            "phaseType": "",
+            "children": [
+                {
+                    "bimCategoryId": 1,
+                    "docId": 150,
+                    "id": 2,
+                    "majorType": "bridge",
+                    "name": "qiaotou.rvt",
+                    "phaseType": "developing",
+                    "projectId": 23,
+                    "recordCreateDate": 1663642497029,
+                    "recordUpdateDate": 1676861910031,
+                    "sceneId": 9013003,
+                    "sceneVersion": 28,
+                    "treeId": 9013003
+                },
+                {
+                    "code": "pd_mian_01",
+                    "id": 3,
+                    "leaf": true,
+                    "name": "浦东主桥",
+                    "parentId": 1,
+                    "projectId": 23,
+                    "recordCreateDate": 1663552607717,
+                    "recordUpdateDate": 1670904184276,
+                    "treeId": 3,
+                    "treeLevel": 2,
+                    "type": "treeNode",
+                    "majorType": "",
+                    "phaseType": "",
+                    "children": [
+                        {
+                            "bimCategoryId": 3,
+                            "code": "sfsdf",
+                            "docId": 18,
+                            "id": 18,
+                            "majorType": "house",
+                            "name": "南区度假酒店-e-2018.rvt",
+                            "phaseType": "preparing",
+                            "projectId": 23,
+                            "recordCreateDate": 1669778526353,
+                            "recordUpdateDate": 1669778790033,
+                            "sceneId": 8734141,
+                            "sceneVersion": 19,
+                            "treeId": 8734141
+                        },
+                        {
+                            "bimCategoryId": 3,
+                            "code": "xfzzzz",
+                            "docId": 19,
+                            "id": 19,
+                            "majorType": "bridge",
+                            "name": "小房子-2018.rvt",
+                            "phaseType": "developing",
+                            "projectId": 23,
+                            "recordCreateDate": 1669778915351,
+                            "recordUpdateDate": 1669779000078,
+                            "sceneId": 8734143,
+                            "sceneVersion": 20,
+                            "treeId": 8734143
+                        },
+                        {
+                            "code": "zq_left",
+                            "id": 5,
+                            "leaf": true,
+                            "name": "主桥左车道",
+                            "parentId": 3,
+                            "projectId": 23,
+                            "recordCreateDate": 1663571440611,
+                            "recordUpdateDate": 1670904184278,
+                            "treeId": 5,
+                            "treeLevel": 3,
+                            "type": "treeNode",
+                            "majorType": "",
+                            "phaseType": "",
+                            "children": [
+                                {
+                                    "bimCategoryId": 5,
+                                    "code": "zuochedao",
+                                    "docId": 4,
+                                    "id": 4,
+                                    "majorType": "bridge",
+                                    "name": "zuochedao.rvt",
+                                    "phaseType": "preparing",
+                                    "projectId": 23,
+                                    "recordCreateDate": 1663732437836,
+                                    "recordUpdateDate": 1664178630010,
+                                    "sceneId": 8574001,
+                                    "sceneVersion": 7,
+                                    "treeId": 8574001
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "code": "yq",
+                    "id": 4,
+                    "leaf": true,
+                    "name": "引桥",
+                    "parentId": 1,
+                    "projectId": 23,
+                    "recordCreateDate": 1663571306244,
+                    "recordUpdateDate": 1670904184280,
+                    "treeId": 4,
+                    "treeLevel": 2,
+                    "type": "treeNode",
+                    "majorType": "",
+                    "phaseType": "",
+                    "children": [
+                        {
+                            "bimCategoryId": 4,
+                            "code": "yinqiao",
+                            "docId": 6,
+                            "id": 3,
+                            "majorType": "bridge",
+                            "name": "yinqiao.rvt",
+                            "phaseType": "preparing",
+                            "projectId": 23,
+                            "recordCreateDate": 1663730430179,
+                            "recordUpdateDate": 1673252460015,
+                            "sceneId": 8574003,
+                            "sceneVersion": 27,
+                            "treeId": 8574003
+                        },
+                        {
+                            "bimCategoryId": 4,
+                            "docId": 109,
+                            "id": 101,
+                            "majorType": "house",
+                            "name": "路灯-主(1).rfa",
+                            "phaseType": "developing",
+                            "projectId": 23,
+                            "recordCreateDate": 1672906927916,
+                            "recordUpdateDate": 1675826640012,
+                            "sceneId": 8971938,
+                            "treeId": 8971938
+                        }
+                    ]
+                },
+                {
+                    "code": "mt",
+                    "id": 10,
+                    "leaf": true,
+                    "name": "多版本测试",
+                    "parentId": 1,
+                    "projectId": 23,
+                    "recordCreateDate": 1664249844557,
+                    "recordUpdateDate": 1670904184282,
+                    "treeId": 10,
+                    "treeLevel": 2,
+                    "type": "treeNode",
+                    "majorType": "",
+                    "phaseType": "",
+                    "children": [
+                        {
+                            "bimCategoryId": 10,
+                            "code": "xjdx",
+                            "docId": 7,
+                            "id": 6,
+                            "majorType": "bridge",
+                            "name": "三屯碑-新疆大学区间.rvt",
+                            "phaseType": "developing",
+                            "projectId": 23,
+                            "recordCreateDate": 1664249918693,
+                            "recordUpdateDate": 1664250510019,
+                            "sceneId": 8591595,
+                            "sceneVersion": 10,
+                            "treeId": 8591595
+                        },
+                        {
+                            "bimCategoryId": 10,
+                            "code": "ZX2017",
+                            "docId": 8,
+                            "id": 7,
+                            "majorType": "bridge",
+                            "name": "14181800-ZX-SUIT-20220520.rvt",
+                            "phaseType": " finished",
+                            "projectId": 23,
+                            "recordCreateDate": 1664250049239,
+                            "recordUpdateDate": 1665996600050,
+                            "sceneId": 8591687,
+                            "sceneVersion": 17,
+                            "treeId": 8591687
+                        },
+                        {
+                            "bimCategoryId": 10,
+                            "code": "NQ2018",
+                            "docId": 9,
+                            "id": 8,
+                            "majorType": "house",
+                            "name": "南区度假酒店.rvt",
+                            "phaseType": "developing",
+                            "projectId": 23,
+                            "recordCreateDate": 1664250214822,
+                            "recordUpdateDate": 1664264580010,
+                            "sceneId": 8591688,
+                            "sceneVersion": 13,
+                            "treeId": 8591688
+                        },
+                        {
+                            "bimCategoryId": 10,
+                            "code": "DL2019",
+                            "docId": 10,
+                            "id": 9,
+                            "majorType": "bridge",
+                            "name": "道路K8+93-K9+005.rvt",
+                            "phaseType": "developing",
+                            "projectId": 23,
+                            "recordCreateDate": 1664250512123,
+                            "recordUpdateDate": 1664252520015,
+                            "sceneId": 8591690,
+                            "sceneVersion": 12,
+                            "treeId": 8591690
+                        },
+                        {
+                            "bimCategoryId": 10,
+                            "code": "oo",
+                            "docId": 22,
+                            "id": 22,
+                            "majorType": "house",
+                            "name": "99999999.rvt",
+                            "phaseType": "preparing",
+                            "projectId": 23,
+                            "recordCreateDate": 1669796788250,
+                            "recordUpdateDate": 1669796940013,
+                            "sceneId": 8735377,
+                            "sceneVersion": 21,
+                            "treeId": 8735377
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

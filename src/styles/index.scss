@@ -1,0 +1,167 @@
+@use './elementVar.scss';
+@import './root.scss';
+@import 'src/styles/variables.module';
+@import './mixin.scss';
+@import './transition.scss';
+@import 'src/styles/element-plus';
+@import './sidebar.scss';
+.BMap_cpyCtrl {
+  display: none;
+}
+.anchorBL {
+  display: none;
+}
+*{
+  margin: 0;
+  padding: 0;
+}
+ul,li{
+  list-style: none;
+}
+// 
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: var(--el-font-family);
+
+  --el-icon-color: $icon-color;
+  // --box-shadow-tab-color: $box-shadow-tab;
+    
+  // --menuText:$menuText;
+  // --menuTextDeep:$menuTextDeep;
+  // --menuActiveText: $menuActiveText;
+  // --menuActiveTextDeep:$menuActiveTextDeep;
+  // --subMenuActiveText:$subMenuActiveText;
+  // --subMenuActiveTextDeep:$subMenuActiveTextDeep; 
+  // --menuBg:$menuBg;
+  // --menuBgDeep:$menuBgDeep;
+  // --menuBgCon:$menuBgCon;
+  // --menuBgConDeep:$menuBgConDeep;
+  // --menuBorderLeft:$menuBorderLeft;
+  // --menuBorderLeftDeep:$menuBorderLeftDeep;
+  // --menuTopBg:$menuTopBg;
+  // --menuTopBgDeep: $menuTopBgDeep;
+
+  // --menuActiveBg:$menuActiveBg;
+  // --menuActiveBgDeep:$menuActiveBgDeep;
+  // --menuPopup: $menuPopup;
+  // --menuHover: $menuHover; // 没用到
+  // --subMenuBg:$subMenuBg; // 没用到
+  // --subMenuHover:$subMenuHover; // 没用到
+  // --sideBarWidth:$sideBarWidth;
+  // --sideBarHeight:$sideBarHeight;
+
+
+
+  // --box-shadow-primary:$box-shadow-primary;
+  // --box-shadow-bar: $box-shadow-bar;
+  // --box-shadow-button:$box-shadow-button;
+  // --box-shadow-tab:$box-shadow-tab;
+  // --box-shadow-page:$box-shadow-page;
+
+  // --color-icon: map.get($icon-color, 'darker');
+}
+label {
+  font-weight: 700;
+}
+
+html {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+#app {
+  height: 100%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+a:focus,
+a:active {
+  outline: none;
+}
+
+a,
+a:focus,
+a:hover {
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+}
+
+div:focus {
+  outline: none;
+}
+
+.clearfix {
+  &:after {
+    visibility: hidden;
+    display: block;
+    font-size: 0;
+    content: ' ';
+    clear: both;
+    height: 0;
+  }
+}
+
+p {
+  margin: 0;
+}
+// main-container global css
+.app-container {
+  padding: 0px 20px;
+  // padding: 0px 20px 20px;
+  overflow-y: auto;
+  @include scrollBar6;
+  height: 88vh;
+}
+// 分页右对齐
+.pagination-container {
+  float: right;
+}
+// 表格组件
+.vxe-table--render-default, .el-table {
+  margin-top: 20px;
+}
+
+// 树滚动条 首页滚动条 项目附件 modelTree场景 模型属性 右侧视口 ui中查看弹出框 标签页
+.tree, .dsshboard_pd, .filter-tree, .content, .attrlist, .viewList,.menuBox,.viewDialog .el-dialog__body{
+  @include scrollBar
+}
+
+// 权限-选择图标  结构配置树  规范右侧面板 弹框body 签章图片
+.icon-select__list, .structure, .rightStandardCard, .el-dialog__body, .shareList .content, .el-table__body-wrapper, .doclists, .el-tree, .js-properties-panel,
+.privateContent, .shareContent, .model-tree1,.imgUpload .el-upload-list,.transfer-contain .left .main, .trans-tree, .default_tree, .scene_list, .customScroll {
+  @include scrollBar6
+}
+.default_tree, .pano_viewpoint_list {
+  @include scrollBar6-h
+}
+
+
+// 页面的切换效果
+/* fade-slide */
+.fade-slide-leave-active,
+.fade-slide-enter-active {
+	transition: all 0.3s;
+}
+.fade-slide-enter-from {
+	opacity: 0;
+	transform: translateX(-30px);
+}
+.fade-slide-leave-to {
+	opacity: 0;
+	transform: translateX(30px);
+}
+// el-select的字体修改（暂时）
+.el-scrollbar .el-select-dropdown__item{
+  font-size: 12px !important;
+}
